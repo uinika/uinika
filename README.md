@@ -3,7 +3,7 @@
 :computer: **I** am a **Electronics**, **Embedded** & **Web** Developer with interesting ideas.
 
 - :link: Here is UinIO Lab Homepage **www.UinIO.com**
-- :link: Here is my open-source repository on Gitee for China **https://gitee.com/uinika**
+- :link: Here is my Gitee repository for China **https://gitee.com/uinika**
 
 :globe_with_meridians: Below are some electronic design assistance tools provided by my website:
 
